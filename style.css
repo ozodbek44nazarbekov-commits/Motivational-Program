@@ -1,0 +1,74 @@
+/* ======= BODY ======= */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  transition: background 0.5s;
+}
+
+/* ======= HEADER ======= */
+header {
+  text-align: center;
+  padding: 40px 20px 20px 20px;
+}
+
+header h1 {
+  font-size: 2.3rem;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 10px rgba(0,0,0,0.7);
+}
+
+header p {
+  font-size: 1.1rem;
+  color: #ddd;
+}
+
+/* ======= DASHBOARD ======= */
+.dashboard {
+  padding: 30px 20px;
+  width: 100%;
+  max-width: 500px;
+}
+
+.dashboard-cards {
+  display: flex;
+  justify-content: center;
+}
+
+.card {
+  background: linear-gradient(145deg, #00fffc, #000);
+  padding: 30px 20px;
+  border-radius: 20px;
+  text-align: center;
+  cursor: pointer;
+  box-shadow: 0 0 20px #00fffc, 0 0 40px #00fffc, 0 0 60px #00fffc;
+  transition: transform 0.4s, box-shadow 0.4s, background 0.5s;
+  min-width: 300px;
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 0 25px #ff00ff, 0 0 50px #ff00ff, 0 0 70px #ff00ff;
+}
+
+.fade-in {
+  animation: fadeIn 0.6s;
+}
+
+@keyframes fadeIn {
+  from {opacity:0; transform: translateY(20px);}
+  to {opacity:1; transform: translateY(0);}
+}
+
+/* ======= RESPONSIVE ======= */
+@media (max-width: 480px) {
+  .card {
+    min-width: 90%;
+    padding: 25px 15px;
+  }
+}
